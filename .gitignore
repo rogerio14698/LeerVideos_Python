@@ -1,0 +1,5 @@
+# Ignorar videos locales
+videos/
+
+# Ignorar JSON generados
+archivos_JSON/
